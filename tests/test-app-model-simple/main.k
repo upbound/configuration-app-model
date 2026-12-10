@@ -23,7 +23,7 @@ _items = [
                         name: "app1"
                         namespace: "test-namespace"
                     }
-                    spec: {
+                    spec = {
                         replicas: 2
                         selector: {
                             matchLabels: {
@@ -31,7 +31,7 @@ _items = [
                                 "app.kubernetes.io/name": "app1"
                             }
                         }
-                        template: {
+                        template = {
                             metadata: {
                                 annotations: {
                                     "prometheus.io/port": "80"
@@ -44,7 +44,7 @@ _items = [
                                     "tier": "frontend"
                                 }
                             }
-                            spec: {
+                            spec = {
                                 affinity: {
                                     nodeAffinity: {
                                         requiredDuringSchedulingIgnoredDuringExecution: {
